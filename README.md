@@ -106,5 +106,5 @@ Contributions are welcome! Feel free to submit a pull request or open an issue.
 This project is licensed under the **MIT License**.
 
 ## Contact
-For any inquiries, contact **rudrakalariya1@gmail.com**.
+For any inquiries, contact **yashdantaliya@gmail.com**.
 
